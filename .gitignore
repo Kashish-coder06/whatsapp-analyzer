@@ -28,3 +28,8 @@ Thumbs.db
 dump_page.html
 .tempmediaStorage/
 *.log
+# Keep local environment files private; commit only placeholders
+.env.*
+!.env.example
+!.env.*.example
+.envrc
